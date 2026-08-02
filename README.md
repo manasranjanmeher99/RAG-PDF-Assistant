@@ -254,4 +254,4 @@ Please consider giving it a ⭐ on GitHub.
 ## 📬 Connect With Me
 
 - **GitHub:** https://github.com/manasranjanmeher99
-- **LinkedIn:** [https://linkedin.com/in/yourusername](https://www.linkedin.com/in/manas-ranjan-meher-606181280/)
+- **LinkedIn:** [https://linkedin.com/in/manasranjanmeher](https://www.linkedin.com/in/manas-ranjan-meher-606181280/)
